@@ -1,0 +1,12 @@
+{
+  "usuarios": [
+    {
+      "nombre": "Fernando Eleazar Arango",
+      "correo": "fernandito05@gescomin.com",
+      "rol": "Administrador",
+      "estado": "Activo",
+      "id": "HS-WchXJfJ4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Módulo de Asignación de Usuarios</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Módulo de Asignación de Nuevos Usuarios</h1>
+
+      <div class="card">
+        <h2 id="form-title">Registrar / Asignar Usuario</h2>
+        <form id="user-form">
+          <input type="hidden" id="user-id" />
+
+          <div class="form-group">
+            <label for="nombre">Nombre completo:</label>
+            <input
+              type="text"
+              id="nombre"
+              required
+              placeholder="Ej. Ana Torres"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="correo">Correo electrónico:</label>
+            <input
+              type="email"
+              id="correo"
+              required
+              placeholder="Ej. ana@ejemplo.com"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="rol">Rol asignado:</label>
+            <select id="rol" required>
+              <option value="">Seleccione un rol...</option>
+              <option value="Administrador">Administrador</option>
+              <option value="Supervisor">Supervisor</option>
+              <option value="Operador">Operador</option>
+              <option value="Invitado">Invitado</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="estado">Estado:</label>
+            <select id="estado" required>
+              <option value="Activo">Activo</option>
+              <option value="Inactivo">Inactivo</option>
+            </select>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="btn-submit" class="btn btn-primary">
+              Guardar Usuario
+            </button>
+            <button
+              type="button"
+              id="btn-cancel"
+              class="btn btn-secondary"
+              style="display: none"
+            >
+              Cancelar
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Usuarios Asignados</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nombre</th>
+              <th>Correo</th>
+              <th>Rol</th>
+              <th>Estado</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="users-table-body">
+            <!-- Los registros se cargan dinámicamente desde app.js -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
